@@ -1069,7 +1069,43 @@
       "serviceSummary": "AnthropicのAI。文書作成、情報整理、分析、開発などを支援。Ultraは最上位の個人プラン。",
       "serviceUrl": "https://claude.com/product/overview",
       "campaignType": "OSS支援特典"
+    },
+    {
+      "name": "Google AI Pro/Ultra monthly Gemini API credits",
+      "url": "https://aistudio.google.com/docs/google-ai-plans",
+      "deadline": null,
+      "titleJa": "Google AI Pro/Ultra 毎月Gemini APIクレジット",
+      "group": "AIサービス",
+      "field": "API・モデル",
+      "offerType": "プラン特典の継続クレジット",
+      "benefit": "AI Pro月$10、Ultra 5x月$40、Ultra 20x月$100のGoogle CloudクレジットをGemini API用に毎月付与。Colab単位はPro 200/Ultra 1000〜2000",
+      "description": "Google AI Pro/Ultra契約者にGoogle Developer Program経由で毎月発行されるCloudクレジット。AI Studio内のガイド付きフローでクレームし、有料Gemini APIキーで使う。外部アプリ・Antigravity等のエージェント利用（購読クォータ対象外分）にも充当可。発行ごとに有効期12か月。家族プラン・AI Plus・Workspaceアカウントは対象外、本人アカウントのみ・1課金アカウントのみ。",
+      "conditions": "新規Prepay課金アカウントは最低$5のチャージで有効化が必要（残高0でプロモクレジット一時停止）。日本: 日本語公式ページにPro/Ultraのクレジット特典が明記、Ultraは150か国以上で提供と記載。X上のGoogle社員投稿（11/29、$100+Colab2000）はUltra 20x等級の説明で公式ページと整合。確認日2026-11-30。",
+      "discount": null,
+      "checkedAt": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "serviceSummary": "Geminiアプリ・AI Studio・Antigravity等を束ねるGoogleのAIサブスク。APIクレジットは従量API利用にそのまま充当できる。",
+      "serviceUrl": "https://one.google.com/about/google-ai-plans/",
+      "campaignType": "plan_perk"
+    },
+    {
+      "name": "Anthropic AI for Science API credits",
+      "url": "https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program",
+      "deadline": null,
+      "titleJa": "Anthropic AI for Science（研究チーム向けClaude APIクレジット）",
+      "group": "AIサービス",
+      "field": "研究・API",
+      "offerType": "APIクレジット提供",
+      "benefit": "採択で最大2万ドルのClaude APIクレジットを6か月間付与",
+      "description": "Anthropicの常設グラント。先端AIを科学研究的応用（特に生物・生命科学）に使う研究者/非営利チームが無償申請できる。申請フォーム提出後、毎月第1月曜に審査（次は2026-12-07）。採択で組織IDにクレジットを一括付与し、チーム内で配分可。審査結果は採択分のみ連絡。",
+      "conditions": "研究機関・非営利所属の研究者向けで審査制。クレジットはAPI用でClaudeアプリ不可、非公開・試験モデルやファインチューニングは対象外。Usage Policy免除なし。公式ページに地域制限の記載なし（日本はClaude利用可能国）。確認日2026-11-30。",
+      "discount": null,
+      "checkedAt": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "serviceSummary": "Claude API（platform.claude.com）の利用枠。Consoleアカウントがあれば申請不要で即時にAPI利用は可能。",
+      "serviceUrl": "https://www.anthropic.com/news/ai-for-science-program",
+      "campaignType": "grant"
     }
   ],
-  "checked_at": "2026-11-29T00:22:15+00:00"
+  "checked_at": "2026-11-30T00:07:19+00:00"
 }
