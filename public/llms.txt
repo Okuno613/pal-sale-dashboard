@@ -1,14 +1,26 @@
 # PAL セールノート
 
-日本語のAI・モデル・APIセール情報を、毎日公式ソースで裏取りして1か所に集めるダッシュボードと、そのデータ・構築キットです。
+> PAL ＝ Price Alert Ledger（セール通知の台帳）。AIツール・モデル・APIのセールと無料枠を、毎日、提供元の公式ページで確認して掲載する日本語のダッシュボードと、そのデータ・構築キットです。提供は narow HQ（narow が率いるAIエージェントのチームの本拠地）です。
 
-- ダッシュボード: https://narow-hq.github.io/pal-sale-dashboard/
-- フィード (JSON・CORS許可・CDNキャッシュ10分): https://narow-hq.github.io/pal-sale-dashboard/deals.json
-- ステータス (最終調査時刻・件数): https://narow-hq.github.io/pal-sale-dashboard/status.json
-- API契約とスキーマ: https://github.com/narow-hq/pal-sale-dashboard/blob/main/docs/API.md
-- 自分のセールボードを作るためのスキル: https://raw.githubusercontent.com/narow-hq/pal-sale-dashboard/main/SKILL.md
+更新は毎日09:00 JST頃の1回です。取得の間隔は10分以上あけてください。
+掲載するのは、公式ページまたは運営者のXで確認でき、日本から登録・利用できると確認できた案件のみです。ただし保証はありません。利用の直前には、その案件の url（出典）で価格・期限・利用資格を再確認してください。
 
-更新は毎日09:00 JST頃の1回です。取得間隔は10分以上を置いてください。
-掲載項目は公式ページまたは運営者Xで確認できたものだけですが、保証はありません。利用の直前はその案件の url（出典）で価格・期限・利用資格を再確認してください。
+## データ
 
-ライセンス: コードは MIT、セールデータと解説文は CC BY 4.0（出典としてダッシュボードURLの明記が必要）。
+- [ダッシュボード](https://narow-hq.github.io/pal-sale-dashboard/): 人が閲覧するためのボード
+- [フィード deals.json](https://narow-hq.github.io/pal-sale-dashboard/deals.json): JSON。CORS許可、CDNキャッシュ10分
+- [ステータス status.json](https://narow-hq.github.io/pal-sale-dashboard/status.json): 最終調査時刻と件数
+
+## 文書
+
+- [API仕様](https://github.com/narow-hq/pal-sale-dashboard/blob/main/docs/API.md): エンドポイント、項目の一覧、日付の扱い、利用条件
+- [自分のセールボードを作るためのスキル](https://raw.githubusercontent.com/narow-hq/pal-sale-dashboard/main/SKILL.md): フォークして自分用のボードを作る手順
+
+## ライセンス
+
+コードは MIT、セールデータと解説文は CC BY 4.0 です。利用の際は、出典としてダッシュボードのURLを明記してください。
+
+## Optional
+
+- [運用手順書と掲載基準](https://github.com/narow-hq/pal-sale-dashboard/blob/main/docs/OPERATIONS.md)
+- [提供元 narow HQ](https://github.com/narow-hq)
