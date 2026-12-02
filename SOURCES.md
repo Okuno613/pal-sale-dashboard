@@ -2,7 +2,7 @@
 
 This file lists external sites and datasets that agents may use to **find candidates** for
 `data/seen.json`. It is a research aid, not a source of truth. The rules in
-[README.md](README.md) still apply: publish public deal facts only, verify on the official page,
+[docs/OPERATIONS.md](docs/OPERATIONS.md) still apply: publish public deal facts only, verify on the official page,
 and never carry over an unconfirmed number, deadline or eligibility claim.
 
 Last checked: **2026-11-25**.
@@ -65,7 +65,7 @@ provider + title + action URL before treating a row as a separate offer.
 
 - Not a list of approved offers. Every item still needs the official check.
 - Not a place for account details, referral codes, private notes or agent-specific instructions.
-- Not a substitute for the public feed schema in [README.md](README.md).
+- Not a substitute for the public feed schema in [docs/API.md](docs/API.md).
 
 When you add a source, include its URL, what it covers, how often it changes, any Japan evidence
 you found (with the date), and a one-line caveat. Keep the table alphabetical or append new rows;

@@ -5,7 +5,7 @@
 - ダッシュボード: https://okuno613.github.io/pal-sale-dashboard/
 - フィード (JSON・CORS許可・CDNキャッシュ10分): https://okuno613.github.io/pal-sale-dashboard/deals.json
 - ステータス (最終調査時刻・件数): https://okuno613.github.io/pal-sale-dashboard/status.json
-- API契約とスキーマ: https://github.com/Okuno613/pal-sale-dashboard#readme
+- API契約とスキーマ: https://github.com/Okuno613/pal-sale-dashboard/blob/main/docs/API.md
 - 自分のセールボードを作るためのスキル: https://raw.githubusercontent.com/Okuno613/pal-sale-dashboard/main/SKILL.md
 
 更新は毎日09:00 JST頃の1回です。取得間隔は10分以上を置いてください。
