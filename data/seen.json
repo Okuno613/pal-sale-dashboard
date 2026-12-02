@@ -1161,7 +1161,117 @@
       "serviceSummary": "多数のモデルを1つのAPIで利用できるOpenRouterのアグリゲーター",
       "serviceUrl": "https://openrouter.ai/",
       "campaignType": "プレビュー無料枠"
+    },
+    {
+      "name": "Grammarly Pro 55% off Black Friday",
+      "url": "https://www.grammarly.com/black-friday",
+      "deadline": null,
+      "benefit": "50% OFF",
+      "description": "Proプランが50%オフ。",
+      "conditions": "初回契約のみ割引。ページに終了日の明記なし（2026-12-01確認）。価格は出典をご確認ください。",
+      "discount": 50,
+      "checkedAt": "2026-12-01",
+      "addedAt": "2026-11-25"
+    },
+    {
+      "name": "DM Champ lifetime 10% off",
+      "url": "https://appsumo.com/products/dm-champ/",
+      "deadline": "2026-12-05",
+      "benefit": "$69（通常価格）",
+      "description": "AI営業エージェントの生涯ライセンスが$69。WhatsApp・Instagram・iMessageなどのDMで24時間対応。",
+      "conditions": "AppSumoでの販売。10%オフは12/1で終了し、通常価格に戻った。ブラックフライデーセールは12/5頃まで継続の見込み。価格は出典をご確認ください。",
+      "discount": null,
+      "checkedAt": "2026-12-02",
+      "addedAt": "2026-11-26"
+    },
+    {
+      "name": "A-Leads lifetime 10% off",
+      "url": "https://appsumo.com/products/a-leads/",
+      "deadline": "2026-12-05",
+      "benefit": "$79（通常価格）",
+      "description": "B2Bリード検索・連絡先エンリッチメントツールの生涯ライセンスが$79。リアルタイムで検証済みのメール・電話番号、CRM連携に対応。",
+      "conditions": "AppSumoでの販売。10%オフは12/1で終了し、通常価格に戻った。ブラックフライデーセールは12/5頃まで継続の見込み。価格は出典をご確認ください。",
+      "discount": null,
+      "checkedAt": "2026-12-02",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "name": "Visby lifetime 10% off",
+      "url": "https://appsumo.com/products/visby/",
+      "deadline": "2026-12-05",
+      "benefit": "$79（通常価格）",
+      "description": "GEO・AI検索最適化ツールの生涯ライセンスが$79。AIブランド言及の追跡、競合ベンチマーク、コンテンツ改善に対応。",
+      "conditions": "AppSumoでの販売。10%オフは12/1で終了し、通常価格に戻った。ブラックフライデーセールは12/5頃まで継続の見込み。価格は出典をご確認ください。",
+      "discount": null,
+      "checkedAt": "2026-12-02",
+      "addedAt": "2026-11-26"
+    },
+    {
+      "name": "Dialora lifetime 10% off",
+      "url": "https://appsumo.com/products/dialora/",
+      "deadline": "2026-12-05",
+      "benefit": "$69（通常価格）",
+      "description": "AI音声エージェントの生涯ライセンスが$69。電話応対、見込み客の選別、予約受付を24時間自動化。",
+      "conditions": "AppSumoでの販売。10%オフは12/1で終了し、通常価格に戻った。ブラックフライデーセールは12/5頃まで継続の見込み。価格は出典をご確認ください。",
+      "discount": null,
+      "checkedAt": "2026-12-02",
+      "addedAt": "2026-11-29"
+    },
+    {
+      "name": "Plutio lifetime 10% off",
+      "url": "https://appsumo.com/products/plutio/",
+      "deadline": "2026-12-05",
+      "benefit": "$89（通常価格）",
+      "description": "AI搭載CRMの生涯ライセンスが$89。プロジェクト、提案書、契約書、請求書、クライアントポータルを一元管理。",
+      "conditions": "AppSumoでの販売。10%オフは12/1で終了し、通常価格に戻った。ブラックフライデーセールは12/5頃まで継続の見込み。価格は出典をご確認ください。",
+      "discount": null,
+      "checkedAt": "2026-12-02",
+      "addedAt": "2026-11-29"
+    },
+    {
+      "name": "reap lifetime 10% off",
+      "url": "https://appsumo.com/products/reap/",
+      "deadline": "2026-12-05",
+      "benefit": "$89（通常価格）",
+      "description": "AI動画編集ツールの生涯ライセンスが$89。クリップ抽出、字幕、吹き替え、編集にClaude、ChatGPT、Cursorから対応。",
+      "conditions": "AppSumoでの販売。10%オフは12/1で終了し、通常価格に戻った。ブラックフライデーセールは12/5頃まで継続の見込み。価格は出典をご確認ください。",
+      "discount": null,
+      "checkedAt": "2026-12-02",
+      "addedAt": "2026-11-29"
+    },
+    {
+      "name": "RobinReach lifetime 10% off",
+      "url": "https://appsumo.com/products/robinreach/",
+      "deadline": "2026-12-05",
+      "benefit": "$79（通常価格）",
+      "description": "SNS自動化ツールの生涯ライセンスが$79。13プラットフォームへの投稿、AIコンテンツ作成、MCP連携に対応。",
+      "conditions": "AppSumoでの販売。10%オフは12/1で終了し、通常価格に戻った。ブラックフライデーセールは12/5頃まで継続の見込み。価格は出典をご確認ください。",
+      "discount": null,
+      "checkedAt": "2026-12-02",
+      "addedAt": "2026-11-29"
+    },
+    {
+      "name": "ZeroWork lifetime 10% off",
+      "url": "https://appsumo.com/products/zerowork/",
+      "deadline": "2026-12-05",
+      "benefit": "$109（通常価格）",
+      "description": "ノーコードAIブラウザ自動化ツールの生涯ライセンスが$109。データ収集、リード生成、SNSタスクの実行に対応。",
+      "conditions": "AppSumoでの販売。10%オフは12/1で終了し、通常価格に戻った。ブラックフライデーセールは12/5頃まで継続の見込み。価格は出典をご確認ください。",
+      "discount": null,
+      "checkedAt": "2026-12-02",
+      "addedAt": "2026-11-29"
+    },
+    {
+      "name": "CluGTM lifetime 15% off",
+      "url": "https://appsumo.com/products/clugtm/",
+      "deadline": "2026-12-05",
+      "benefit": "$89（通常価格）",
+      "description": "10億件超のプロフィール検索、25以上のプロバイダーからのエンリッチメント、AIによるリード調査ができるGTMプラットフォームの生涯ライセンスが$89。",
+      "conditions": "AppSumoでの販売。10%オフは12/1で終了し、通常価格に戻った。ブラックフライデーセールは12/5頃まで継続の見込み。価格は出典をご確認ください。",
+      "discount": null,
+      "checkedAt": "2026-12-02",
+      "addedAt": "2026-11-30"
     }
   ],
-  "checked_at": "2026-12-02T00:07:11+00:00"
+  "checked_at": "2026-12-02T11:57:27+00:00"
 }
