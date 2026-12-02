@@ -3,9 +3,10 @@
   <img src="https://raw.githubusercontent.com/narow-hq/brand/main/logo/narow-logo-wide-for-light-transparent.png" alt="narow HQ" width="560">
 </picture>
 
-<!-- PAL セールノートの製品アイコン（ILROの確定版）。画像を置いたら、下のコメントを外す。
-<p><img src="docs/pal-icon.png" alt="PAL セールノートのアイコン" width="160"></p>
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/pal-icon.png">
+  <img src="docs/pal-icon-light.png" alt="PAL セールノートのアイコン" width="160">
+</picture>
 
 # PAL セールノート
 
