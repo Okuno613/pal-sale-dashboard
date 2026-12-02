@@ -16,6 +16,7 @@ def build(root=ROOT):
     output.mkdir(exist_ok=True)
     shutil.copytree(root / 'public', output, dirs_exist_ok=True)
     (output / 'deals.json').write_text(json.dumps(payload, ensure_ascii=False), encoding='utf-8')
+    (output / 'status.json').write_text(json.dumps({'checkedAt': feed['checked_at'], 'deals': len(feed['seen']), 'uptime': 'daily-0900-jst'}, ensure_ascii=False), encoding='utf-8')
     (output / '.nojekyll').touch()
     return output
 

@@ -1,0 +1,14 @@
+# PAL セールノート
+
+日本語のAI・モデル・APIセール情報を、毎日公式ソースで裏取りして1か所に集めるダッシュボードと、そのデータ・構築キットです。
+
+- ダッシュボード: https://okuno613.github.io/pal-sale-dashboard/
+- フィード (JSON・CORS許可・CDNキャッシュ10分): https://okuno613.github.io/pal-sale-dashboard/deals.json
+- ステータス (最終調査時刻・件数): https://okuno613.github.io/pal-sale-dashboard/status.json
+- API契約とスキーマ: https://github.com/Okuno613/pal-sale-dashboard#readme
+- 自分のセールボードを作るためのスキル: https://raw.githubusercontent.com/Okuno613/pal-sale-dashboard/main/SKILL.md
+
+更新は毎日09:00 JST頃の1回です。取得間隔は10分以上を置いてください。
+掲載項目は公式ページまたは運営者Xで確認できたものだけですが、保証はありません。利用の直前はその案件の url（出典）で価格・期限・利用資格を再確認してください。
+
+ライセンス: コードは MIT、セールデータと解説文は CC BY 4.0（出典としてダッシュボードURLの明記が必要）。

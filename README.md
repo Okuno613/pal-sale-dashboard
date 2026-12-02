@@ -1,5 +1,7 @@
 # PAL セールノート
 
+[![最終調査](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fokuno613.github.io%2Fpal-sale-dashboard%2Fstatus.json&query=%24.checkedAt&label=%E6%9C%80%E7%B5%82%E8%AA%BF%E6%9F%BB&color=blue)](https://okuno613.github.io/pal-sale-dashboard/)
+
 日本語の閲覧専用セールダッシュボードです。系統・分野・特典の種類・割引率・期限で絞り込め、並び替えは4種類。ブックマークは端末内に保存され、絞り込み条件はURLで共有できます。購入・登録・アカウント・支払いの導線はありません。
 
 ## 実行方法
@@ -31,7 +33,7 @@ GitHub Pages が `dist/` を配信し、開発セッションが動いていな�
 
 ## 公開API（外部からの抽出）
 
-フィードそのものが読み取り専用のAPIです。エンドポイントは `https://okuno613.github.io/pal-sale-dashboard/deals.json` で、クロスオリジン参照を許可済み（`Access-Control-Allow-Origin: *`）。CDNのキャッシュは10分です。
+フィードそのものが読み取り専用のAPIです。エンドポイントは `https://okuno613.github.io/pal-sale-dashboard/deals.json` で、クロスオリジン参照を許可済み（`Access-Control-Allow-Origin: *`）。CDNのキャッシュは10分です。機械可読のステータス（最終調査時刻・件数）は `status.json`、エージェント向けの発見用ファイルは `llms.txt`（ともに同じURL直下）にあります。自分のボードを作りたい場合はリポジトリ直下の `SKILL.md` をエージェントに渡してください。
 
 トップレベルのキーは `seen`（開催中の案件、1件ずつ）、`catalog`（案件に紐づくキュレーション済みメタデータ）、`checkedAt`（最後に調査が成功した時刻、UTCオフセット付き）、`syncedAt`（生成時刻）、`sourceAvailable`。案件レコードのフィールドは `name`・`url`・`deadline`・`titleJa`・`group`・`field`・`offerType`・`benefit`・`description`・`conditions`・`discount`・`starts`・`checkedAt`・`serviceSummary`・`serviceUrl`・`campaignType`・`addedAt` のみで、未知のフィールドは公開時に破棄されます。日付だけの期限はJSTのその日の終わりです。
 
@@ -54,3 +56,7 @@ GitHub Pages が `dist/` を配信し、開発セッションが動いていな�
 新しいセールは、任意の公開メタデータが付くまで「新着・未整理」として未分類の絞り込みに現れます。ただし掲載の原則として、Pages に出す項目は内容と裏取りが済んだ状態にします（2026-11-25 決定）。割引率と期限が不明なものは不明のままにします。ボーナスクレジットやポイントを、割引率へ黙って換算しないでください。日付だけの期限は JST のその日の終わりを意味し、時刻は未確認と表示します。正確なタイムスタンプには UTC オフセットを含めます。キュレーション済みの正確な期限は、フィードの日付だけの値より優先されます（Qwen は JST では日をまたぎます）。フィード側に正確なタイムスタンプがある場合は、それで更新できます。キュレーション済みの特典は、最新のフィードに無くてもアーカイブに残ります。終了したセールは既定の表示から自動的に外れます。
 
 ランタイムの依存関係・バックエンド・リモートフォント・アナリティクス・サービスワーカーはありません。ブックマークはブラウザのローカルストレージに残ります。表示される出典テキストはすべて textContent 経由で描画され、出典リンクは HTTP(S) のみ許可されます。相対アセットとデータのURLは、プロジェクトの Pages パスとルートドメインの両方に対応します。
+
+## ライセンス
+
+コードとビルドツールは MIT、`data/` の案件データ・フィード・日本語の解説文は CC BY 4.0 です。データを利用する場合は出典として https://okuno613.github.io/pal-sale-dashboard/ を明記してください。上流フィードの初期データとして引用し、自分のボードを公開する運用も歓迎です（`SKILL.md` 参照）。
