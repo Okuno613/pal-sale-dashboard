@@ -16,9 +16,9 @@ license: MIT (code) / CC BY 4.0 (data, with attribution)
 ## 前提
 
 - Python 3.10以上（追加パッケージ不要）
-- Node.js 20以上（テストとチェックにだけ必要）
+- Node.js 20以上（npmスクリプトの実行に必要。Pythonの起動は `scripts/py.mjs` が `python` / `python3` / `py` から自動で選ぶ）
 - 静的サイトを置ける場所（GitHub Pages、Object Storage、ローカルでも可）
-- Windowsの場合 `python3` がMicrosoft Storeのスタブで失敗することがある。`python -X utf8` で実行する
+- Windowsで `deals.py` を直接叩くときは `python -X utf8` を使う（`python3` はMicrosoft Storeのスタブで失敗することがある。npmスクリプト側は自動で回避される）
 
 ## 手順
 

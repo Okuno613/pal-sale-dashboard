@@ -59,7 +59,7 @@ curl -s https://okuno613.github.io/pal-sale-dashboard/deals.json | jq '.seen[0]'
 <details>
 <summary>手元で動かす</summary>
 
-ビルドには Python 3.10 以上が必要です（追加パッケージ不要）。Node.js 20 以上は、チェックとテストの実行にだけ使います。
+ビルドには Python 3.10 以上が必要です（追加パッケージ不要）。npm スクリプトは `python` / `python3` / `py` のうち実際に動くものを自動で選んで起動します（Windows の Microsoft Store スタブは回避されます）。Node.js 20 以上は、チェック・テスト・ビルドの実行に使います。
 
 ```sh
 npm run build
