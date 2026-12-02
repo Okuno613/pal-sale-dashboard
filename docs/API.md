@@ -6,15 +6,15 @@ PAL セールノートのフィードは、そのまま読み取り専用のAPI�
 
 | ファイル | URL | 中身 |
 |---|---|---|
-| `deals.json` | https://okuno613.github.io/pal-sale-dashboard/deals.json | 開催中の案件と、案件に結びつくメタデータ |
-| `status.json` | https://okuno613.github.io/pal-sale-dashboard/status.json | 最終調査の時刻と件数（機械可読のステータス） |
-| `llms.txt` | https://okuno613.github.io/pal-sale-dashboard/llms.txt | エージェント向けの案内 |
+| `deals.json` | https://narow-hq.github.io/pal-sale-dashboard/deals.json | 開催中の案件と、案件に結びつくメタデータ |
+| `status.json` | https://narow-hq.github.io/pal-sale-dashboard/status.json | 最終調査の時刻と件数（機械可読のステータス） |
+| `llms.txt` | https://narow-hq.github.io/pal-sale-dashboard/llms.txt | エージェント向けの案内 |
 
 - クロスオリジンの参照を許可しています（`Access-Control-Allow-Origin: *`）。
 - CDNのキャッシュは10分です。
 
 ```sh
-curl -s https://okuno613.github.io/pal-sale-dashboard/deals.json | jq '.seen[0]'
+curl -s https://narow-hq.github.io/pal-sale-dashboard/deals.json | jq '.seen[0]'
 ```
 
 ## 取得の間隔
@@ -54,10 +54,10 @@ curl -s https://okuno613.github.io/pal-sale-dashboard/deals.json | jq '.seen[0]'
 ## 使うときのお願い
 
 - 価格・期限・利用資格は変わります。掲載や判断の直前には、各案件の `url`（出典）で確かめてください。掲載内容に保証はありません。
-- 表示するときは、出典として https://okuno613.github.io/pal-sale-dashboard/ を書いてください。
+- 表示するときは、出典として https://narow-hq.github.io/pal-sale-dashboard/ を書いてください。
 - 掲載するのは公式で裏取りできた案件だけです。そのため網羅性はまとめサイトより意図的に低く、確かさを優先したデータになっています。
-- 誤りを見つけたら、[Issue](https://github.com/Okuno613/pal-sale-dashboard/issues) で教えてもらえると助かります。
+- 誤りを見つけたら、[Issue](https://github.com/narow-hq/pal-sale-dashboard/issues) で教えてもらえると助かります。
 
 ## ライセンス
 
-データ・フィード・日本語の解説文は CC BY 4.0 です。使うときは出典として https://okuno613.github.io/pal-sale-dashboard/ を書いてください。
+データ・フィード・日本語の解説文は CC BY 4.0 です。使うときは出典として https://narow-hq.github.io/pal-sale-dashboard/ を書いてください。

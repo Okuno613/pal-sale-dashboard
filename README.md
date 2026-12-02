@@ -4,9 +4,9 @@
 
 **AIツール・モデル・APIのセールと無料枠を、毎朝 公式ページで裏取りしてから載せる日本語のボードです。**
 
-[![最終調査](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fokuno613.github.io%2Fpal-sale-dashboard%2Fstatus.json&query=%24.checkedAt&label=%E6%9C%80%E7%B5%82%E8%AA%BF%E6%9F%BB&color=blue)](https://okuno613.github.io/pal-sale-dashboard/) [![掲載件数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fokuno613.github.io%2Fpal-sale-dashboard%2Fstatus.json&query=%24.deals&label=%E6%8E%B2%E8%BC%89%E4%BB%B6%E6%95%B0&suffix=%E4%BB%B6&color=green)](https://okuno613.github.io/pal-sale-dashboard/) ![code: MIT](https://img.shields.io/badge/code-MIT-lightgrey) ![data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)
+[![最終調査](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fnarow-hq.github.io%2Fpal-sale-dashboard%2Fstatus.json&query=%24.checkedAt&label=%E6%9C%80%E7%B5%82%E8%AA%BF%E6%9F%BB&color=blue)](https://narow-hq.github.io/pal-sale-dashboard/) [![掲載件数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fnarow-hq.github.io%2Fpal-sale-dashboard%2Fstatus.json&query=%24.deals&label=%E6%8E%B2%E8%BC%89%E4%BB%B6%E6%95%B0&suffix=%E4%BB%B6&color=green)](https://narow-hq.github.io/pal-sale-dashboard/) ![code: MIT](https://img.shields.io/badge/code-MIT-lightgrey) ![data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)
 
-**[ボードを開く →](https://okuno613.github.io/pal-sale-dashboard/)**　・　[JSONで取り込む](docs/API.md)　・　[自分のボードを作る（SKILL.md）](SKILL.md)
+**[ボードを開く →](https://narow-hq.github.io/pal-sale-dashboard/)**　・　[JSONで取り込む](docs/API.md)　・　[自分のボードを作る（SKILL.md）](SKILL.md)
 
 ![PAL セールノートの画面（2026-12-02時点）](docs/screenshot.png)
 
@@ -34,8 +34,8 @@
 
 | したいこと | 入口 | 要るもの |
 |---|---|---|
-| 今日のセールを見る | [ボードを開く](https://okuno613.github.io/pal-sale-dashboard/) | ブラウザ |
-| 自分のアプリやBotに取り込む | [`deals.json`](https://okuno613.github.io/pal-sale-dashboard/deals.json)（項目は [docs/API.md](docs/API.md)） | 取得の間隔を10分以上あけること |
+| 今日のセールを見る | [ボードを開く](https://narow-hq.github.io/pal-sale-dashboard/) | ブラウザ |
+| 自分のアプリやBotに取り込む | [`deals.json`](https://narow-hq.github.io/pal-sale-dashboard/deals.json)（項目は [docs/API.md](docs/API.md)） | 取得の間隔を10分以上あけること |
 | 自分の好きなジャンルでボードを立てる | [SKILL.md](SKILL.md) をエージェントに渡す | Python 3.10以上 |
 
 **見る：** 系統・分野・特典の種類・割引率・期限で絞り込めます。並び替えは4種類です。絞り込んだ条件はURLで人に渡せます。
@@ -43,18 +43,18 @@
 **取り込む：** フィードは読み取り専用のAPIとして使えます。クロスオリジンの参照を許可しています。
 
 ```sh
-curl -s https://okuno613.github.io/pal-sale-dashboard/deals.json | jq '.seen[0]'
+curl -s https://narow-hq.github.io/pal-sale-dashboard/deals.json | jq '.seen[0]'
 ```
 
-最終調査の時刻と件数だけなら [`status.json`](https://okuno613.github.io/pal-sale-dashboard/status.json)、エージェント向けの案内は [`llms.txt`](https://okuno613.github.io/pal-sale-dashboard/llms.txt) にあります。
+最終調査の時刻と件数だけなら [`status.json`](https://narow-hq.github.io/pal-sale-dashboard/status.json)、エージェント向けの案内は [`llms.txt`](https://narow-hq.github.io/pal-sale-dashboard/llms.txt) にあります。
 
 **作る：** このリポジトリの仕組みをフォークして、自分の好みのジャンルに絞ったボードを作れます。手順は [SKILL.md](SKILL.md) にまとめてあり、そのままエージェントに渡せます。このボードのフィードを初期データにして始めることもできます（出典の明記をお願いします）。
 
 ## 使うときのお願い
 
 - 価格・期限・利用資格は変わります。使う直前や、判断する直前には、各案件の `url`（出典）で確かめてください。掲載内容に保証はありません。
-- ボードのデータを表示するときは、出典として https://okuno613.github.io/pal-sale-dashboard/ を書いてください。
-- 誤りを見つけたら、[Issue](https://github.com/Okuno613/pal-sale-dashboard/issues) で教えてもらえると助かります。
+- ボードのデータを表示するときは、出典として https://narow-hq.github.io/pal-sale-dashboard/ を書いてください。
+- 誤りを見つけたら、[Issue](https://github.com/narow-hq/pal-sale-dashboard/issues) で教えてもらえると助かります。
 
 <details>
 <summary>手元で動かす</summary>
@@ -79,4 +79,4 @@ npm test
 
 ## ライセンス
 
-コードとビルドツールは MIT、`data/` の案件データ・フィード・日本語の解説文は CC BY 4.0 です。データを使うときは、出典として https://okuno613.github.io/pal-sale-dashboard/ を書いてください。このフィードを初期データにして、自分のボードを公開する使い方も歓迎します（[SKILL.md](SKILL.md) 参照）。
+コードとビルドツールは MIT、`data/` の案件データ・フィード・日本語の解説文は CC BY 4.0 です。データを使うときは、出典として https://narow-hq.github.io/pal-sale-dashboard/ を書いてください。このフィードを初期データにして、自分のボードを公開する使い方も歓迎します（[SKILL.md](SKILL.md) 参照）。

@@ -22,7 +22,7 @@ SEEN = ROOT / 'data/seen.json'
 CATALOG = ROOT / 'data/catalog.json'
 ARCHIVE = ROOT / 'data/archive.json'
 JST = timezone(timedelta(hours=9))
-PAGES_FEED = 'https://okuno613.github.io/pal-sale-dashboard/deals.json'
+PAGES_FEED = 'https://narow-hq.github.io/pal-sale-dashboard/deals.json'
 
 
 def read(path, default):

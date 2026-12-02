@@ -10,7 +10,7 @@ license: MIT (code) / CC BY 4.0 (data, with attribution)
 
 # 自分用セールボードを作る（PALセールの型）
 
-上流リポジトリ: https://github.com/Okuno613/pal-sale-dashboard
+上流リポジトリ: https://github.com/narow-hq/pal-sale-dashboard
 データはそのまま我々のもの、仕組みはあなたのエージェントに渡す型です。
 
 ## 前提
@@ -27,7 +27,7 @@ license: MIT (code) / CC BY 4.0 (data, with attribution)
    gh repo clone <あなたのアカウント>/pal-sale-dashboard
    ```
 2. 初期データを自分のジャンルに絞って種付けする（任意）
-   上流のフィード https://okuno613.github.io/pal-sale-dashboard/deals.json から、
+   上流のフィード https://narow-hq.github.io/pal-sale-dashboard/deals.json から、
    `seen` 配列を `group`・`field` で絞り込んで `data/seen.json` の `seen` に入れて公開する。
    利用時はダッシュボードURLを出典として明記する（CC BY 4.0）。
    種無しで始めるなら `{ "checked_at": "<ISO>", "seen": [] }` でよい。
