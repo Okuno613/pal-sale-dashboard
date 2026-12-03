@@ -1271,7 +1271,26 @@
       "discount": null,
       "checkedAt": "2026-12-02",
       "addedAt": "2026-11-30"
+    },
+    {
+      "name": "Perplexity Orchestrator API DeepSeek V4.1 Flash / GLM 5.3 Flash $0",
+      "url": "https://docs.perplexity.ai/docs/resources/changelog",
+      "deadline": "2026-12-15",
+      "titleJa": "Perplexity API",
+      "group": "AIサービス",
+      "field": "生成AI API",
+      "offerType": "API無料",
+      "benefit": "2モデルが12/15までトークン完全無料",
+      "description": "Orchestrator APIで perplexity/deepseek-v4.1-flash と perplexity/glm-5.3-flash の入力・出力・キャッシュ読みが $0.00/1Mトークン（公式changelog。12/15終了）。期間中は組織あたり各モデル1,000,000 TPM・5,000,000 TPH、超過は429で課金なし。Tier 0から呼び出し可。終了後はglm-5.3-flash $0.15/$0.50、deepseek側は公表レートへ復帰。",
+      "conditions": "日本：公式に地理的制限の記載なし・日本語利用規約あり（18歳以上）。APIプロジェクト作成にクレジットカード登録が必要（初回請求なし＝公式Quickstart）。 signup creditでOrchestratorが呼べるかは要確認。Agent API側のglm-5.3-flashも同一TPM/TPH制限が適用。",
+      "discount": null,
+      "starts": "2026-12-02",
+      "checkedAt": "2026-12-03",
+      "addedAt": "2026-12-03",
+      "serviceSummary": "Perplexityの従量課金API。検索付きエージェント呼び出しと、GPT/Claude/Gemini/xAI等サードパーティモデルの統一レートカードを持つ。",
+      "serviceUrl": "https://docs.perplexity.ai/docs/orchestrator/models",
+      "campaignType": "期間限定価格"
     }
   ],
-  "checked_at": "2026-12-02T11:57:27+00:00"
+  "checked_at": "2026-12-03T00:07:50+00:00"
 }
