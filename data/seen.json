@@ -1307,7 +1307,26 @@
       "addedAt": "2026-12-03",
       "serviceSummary": "音声生成・読み上げ・吹替のAI。音声制作や会話エージェント向け。",
       "serviceUrl": "https://elevenlabs.io/"
+    },
+    {
+      "name": "OpenRouter NVIDIA Nemotron 3.5 free variants",
+      "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+      "deadline": null,
+      "titleJa": "OpenRouterのNemotron 3.5系が:freeで毎日50リクエストまで無料",
+      "group": "モデル枠",
+      "field": "LLM API",
+      "offerType": "毎日の無料枠",
+      "benefit": "Nemotron 3.5 Lightning / Super VL / Ultra / Nano Omni の :free 版が、課金不要で1モデルあたり1日50リクエストまで使える（コンテキスト約100万トークン）",
+      "description": "OpenRouterのモデル一覧APIで :free 版の存在とゼロ価格を12/4実測確認。無料枠はアカウントクレジット$10未満の標準制限（50リクエスト/日、10リクエスト/分）で動作し、カード登録不要。軽量Botの下書き・分類・バッチの無償化に使える。終了日は案内されていない。",
+      "conditions": "OpenRouterアカウント必要（メール/Google、地域制限の記載なし＝日本から利用可）。:free版はレート制限とデータ保存ポリシーが有料版と異なる場合あり。",
+      "discount": null,
+      "starts": "2026-12-03",
+      "checkedAt": "2026-12-04",
+      "addedAt": "2026-12-04",
+      "serviceSummary": "複数プロバイダのモデルを1つのOpenAI互換APIで呼べるルーティングサービス",
+      "serviceUrl": "https://openrouter.ai",
+      "campaignType": "free_tier"
     }
   ],
-  "checked_at": "2026-12-03T00:42:13+00:00"
+  "checked_at": "2026-12-04T00:22:44+00:00"
 }
