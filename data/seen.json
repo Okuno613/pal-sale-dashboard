@@ -1326,7 +1326,26 @@
       "serviceSummary": "複数プロバイダのモデルを1つのOpenAI互換APIで呼べるルーティングサービス",
       "serviceUrl": "https://openrouter.ai",
       "campaignType": "free_tier"
+    },
+    {
+      "name": "Claude free full usage reset",
+      "url": "https://support.claude.com/en/articles/17007452-what-is-a-limit-reset",
+      "deadline": "2026-12-11T07:00:00+09:00",
+      "titleJa": "Claude 全プラン無料フルリセット",
+      "group": "AIサービス",
+      "field": "総合AI",
+      "offerType": "利用枠リセット",
+      "benefit": "Pro/Max/Ultra/Teamに1回だけ無料の全量利用枠リセット（5時間・週次リミットが全モデル分同時に満タン復帰）",
+      "description": "Anthropicが2026-11-10に全有料プランへ配布した無料リセット。Web版・Desktop・MobileのSettings→Usage、またはclau.de/resetの「Reset for free」ボタンで実施。Claude Codeのターミナル/IDEにはボタンが出ないが、制限はアカウント共有なので復帰効果はClaude Codeにも及ぶ。使用後の元に戻せない。未使用のままプラン解約・ダウングレードすると消滅。",
+      "conditions": "Pro/Max/Ultra/Teamのユーザー1人1回。Free/Enterpriseは対象外とされる。期限は2026-12-10 14:00 PT（日本時間12-11 07:00・北京時間12-11 06:00）。出典: 公式ヘルプセンター（limit reset）＋公式開発者アカウントX告知（11/10）。日本はClaude利用可能国。",
+      "discount": null,
+      "starts": "2026-11-10",
+      "checkedAt": "2026-12-05",
+      "addedAt": "2026-12-05",
+      "serviceSummary": "AnthropicのAI。文書作成、情報整理、分析、開発などの作業を支援。",
+      "serviceUrl": "https://claude.com/product/overview",
+      "campaignType": "期間限定リセット特典"
     }
   ],
-  "checked_at": "2026-12-04T00:22:44+00:00"
+  "checked_at": "2026-12-05T00:10:09+00:00"
 }
